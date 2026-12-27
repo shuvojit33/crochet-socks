@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crochet socks: printable pattern</title>
+<script>try { if (localStorage.getItem('sock-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}</script>
+<style>
+:root { --ink:#20303a; --soft:#5b6b74; --line:#d3dbdc; --wool:#e6ebe9; --wool2:#cfd8d6; --heel:#f2b632; --heel2:#e09c10; --toe:#2f6da8; --yarn:#d9482b; --mark:#2c8f4e; }
+@page { size:A4; margin:0; }
+* { box-sizing:border-box; }
+html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { margin:0; background:#c5d6d6; color:var(--ink); font:16px/1.5 "Segoe UI",Arial,sans-serif; }
+h1,h2,h3,.num,.big { font-family:Bahnschrift,"DIN Alternate","Segoe UI",Arial,sans-serif; }
+.tools { position:sticky; top:0; z-index:5; background:var(--ink); color:#fff; padding:14px 20px; display:flex; gap:14px 24px; flex-wrap:wrap; align-items:end; justify-content:center; }
+.tools label { display:grid; gap:4px; font-size:14px; }
+.tools select,.tools input,.tools button { font:inherit; font-size:16px; padding:8px 10px; border:0; border-radius:4px; background:#fff; color:var(--ink); }
+.tools input { width:110px; }
+.tools button { background:var(--heel); font-weight:600; padding:8px 22px; cursor:pointer; }
+.tools :focus-visible { outline:3px solid var(--heel); outline-offset:2px; }
+.page { width:210mm; min-height:297mm; margin:24px auto; background:#fff; padding:15mm 17mm 13mm; display:flex; flex-direction:column; }
+.page footer { margin-top:auto; padding-top:10px; font-size:13px; color:var(--soft); display:flex; justify-content:space-between; }
+h1 { font-size:40px; line-height:1.1; margin:0; font-weight:600; }
+h2 { font-size:29px; line-height:1.15; margin:0; font-weight:600; }
+h3 { font-size:19px; margin:26px 0 8px; font-weight:600; }
+p { margin:0 0 10px; max-width:70ch; }
+.lead { font-size:17px; margin-top:8px; max-width:none; }
+.top { display:flex; justify-content:space-between; gap:24px; align-items:flex-start; margin-bottom:18px; }
+.top svg { width:108px; flex:none; }
+.top .sub { color:var(--soft); margin-top:5px; }
+svg { display:block; max-width:100%; height:auto; }
+svg text { font-family:"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+.fig { margin:4px 0 14px; }
+.facts { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin:6px 0 0; }
+.facts div { border-top:4px solid var(--ink); padding-top:7px; font-size:14px; line-height:1.35; }
+.facts b { display:block; font:600 27px/1.2 Bahnschrift,"Segoe UI",Arial,sans-serif; }
+.road { list-style:none; margin:4px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:16px 20px; }
+.road li { font-size:14px; line-height:1.35; }
+.road svg { width:96px; margin-bottom:4px; }
+.road b { display:block; font-size:15.5px; }
+.road span { color:var(--soft); }
+table { border-collapse:collapse; width:100%; }
+td { border-bottom:1px solid var(--line); padding:8px 10px 8px 0; vertical-align:middle; line-height:1.4; }
+tr { break-inside:avoid; }
+.tight td { padding-top:5px; padding-bottom:5px; } .tight h3 { margin-top:18px; }
+td.tk { width:140px; padding-right:12px; } td.tk div { display:flex; flex-wrap:wrap; gap:5px; }
+.bx { fill:#fff; stroke:var(--ink); stroke-width:2; cursor:pointer; } .bx[aria-checked=true] { fill:var(--mark); stroke:var(--mark); } .bx:focus-visible { outline:3px solid var(--heel); }
+td.tk input { appearance:none; width:19px; height:19px; border:2px solid var(--ink); border-radius:3px; margin:0; background:#fff; cursor:pointer; }
+td.tk input:checked { background:var(--mark); border-color:var(--mark); }
+td.tk input:focus-visible { outline:3px solid var(--heel); }
+td.rw { width:122px; white-space:nowrap; font-weight:600; padding-right:18px; }
+td.num { width:62px; white-space:nowrap; font-size:25px; line-height:1; font-weight:600; padding-right:18px; }
+td.num small { font:400 13px "Segoe UI",Arial,sans-serif; color:var(--soft); margin-left:4px; }
+.j { display:inline-block; width:11px; height:11px; border-radius:50%; background:var(--yarn); margin:0 4px 0 0; }
+.join { white-space:nowrap; font-weight:600; margin-right:9px; }
+.note { border-left:6px solid var(--heel); padding:4px 0 4px 16px; margin:16px 0 4px; }
+.note p:last-child { margin:0; }
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:0 34px; }
+ul,ol { margin:0; padding-left:21px; } li { margin-bottom:7px; }
+.steps { list-style:none; padding:0; counter-reset:s; }
+.steps li { counter-increment:s; position:relative; padding-left:40px; margin-bottom:12px; min-height:28px; }
+.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:27px; height:27px; border-radius:50%; background:var(--ink); color:#fff; font:600 16px/27px Bahnschrift,"Segoe UI",Arial; text-align:center; }
+.short h2 { font-size:27px; } .short .sub { color:var(--soft); margin:4px 0 10px; } .short ul { margin-bottom:10px; font-size:14.5px; } .short li { margin-bottom:3px; }
+.st { display:grid; grid-template-columns:128px 1fr; border-left:6px solid; padding-left:12px; margin-bottom:7px; font-size:14px; break-inside:avoid; }
+.st > div { padding-top:3px; line-height:1.35; } .st > div > b { display:block; font-size:14px; } .st > div span { color:var(--soft); font-size:13px; }
+.st td { padding:2px 8px 2px 0; line-height:1.4; vertical-align:top; } .st td.r { width:68px; font-weight:600; white-space:nowrap; } .st td.n { width:56px; font:600 18px/20px Bahnschrift,"Segoe UI",Arial,sans-serif; }
+.f { display:flex; gap:10px; justify-content:space-between; } .st .k { max-width:55%; text-align:right; flex:none; }
+.st input { appearance:none; width:13px; height:13px; border:1.5px solid var(--ink); border-radius:2px; margin:3px 0 0 3px; background:#fff; cursor:pointer; vertical-align:top; } .st input:checked { background:var(--mark); border-color:var(--mark); } .st input:focus-visible { outline:3px solid var(--heel); }
+.st.hd { border-color:transparent; color:var(--soft); margin-bottom:2px; font-size:13px; } .st.hd td { border:0; } .st.hd td.r,.st.hd td.n { font:400 13px/1.4 "Segoe UI",Arial,sans-serif; } .st .join { margin-right:6px; } .st .j { width:9px; height:9px; margin-right:3px; }
+.page:has(.short) { padding-top:9mm; padding-bottom:8mm; }
+a.v { color:inherit; text-decoration:underline; text-decoration-color:var(--heel2); text-decoration-thickness:2px; text-underline-offset:3px; } a.v:hover { background:#fdf0cf; } a.v:focus-visible { outline:3px solid var(--heel); }
+.t2 .st { margin-bottom:3px; font-size:13.5px; } .t2 .st td { padding-top:.5px; padding-bottom:.5px; }
+.t3 .st { margin-bottom:4px; font-size:12.5px; } .t3 .st td { padding-top:0; padding-bottom:0; } .t3 .st:not(.hd) td.n { font-size:15px; line-height:17px; } .t3 h2 { font-size:25px; } .t3 ul { margin-bottom:6px; font-size:13px; } .t3 .st input { width:11px; height:11px; }
+@media print { body { background:#fff; } .tools { display:none; } .page { margin:0; height:297mm; min-height:0; overflow:hidden; break-after:page; } .page:last-of-type { break-after:auto; } }
+@media screen and (max-width:820px) { .page { width:auto; min-height:0; margin:12px 0; padding:22px 16px; } .facts,.road { grid-template-columns:1fr 1fr; } .cols { grid-template-columns:1fr; } h1 { font-size:31px; } .st { grid-template-columns:1fr; } .st.hd > div { display:none; } .st > div span { margin-left:8px; } .st > div > b { display:inline; } .st td.r { width:62px; } .tools { position:static; justify-content:start; } }
+.nar { display:none; } .hit { cursor:pointer; } svg text { pointer-events:none; }
+/* Paper always gets empty boxes, also when some are ticked on screen. */
+@media print { td.tk input:checked,.st input:checked { background:#fff; border-color:var(--ink); } .bx[aria-checked=true] { fill:#fff; stroke:var(--ink); } }
+/* The page with the stretch note needs a little more room on paper. */
+@media print { .page:has(.stretch) { padding-top:10mm; padding-bottom:8mm; } .page:has(.stretch) li { margin-bottom:3px; } .page:has(.stretch) h3 { margin-top:16px; } }
+/* Bigger check boxes on screen only. The print keeps the small ones. */
+@media screen {
+  .st .k input,.t3 .st .k input { width:18px; height:18px; margin:1px 0 1px 7px; }
+  td.tk input { width:24px; height:24px; } td.tk div { gap:8px; }
+}
+@media screen and (max-width:820px), screen and (pointer:coarse) {
+  .st .k,td.tk div { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+  td.tk div { justify-content:flex-start; }
+  .st .k input,.t3 .st .k input,td.tk input { width:32px; height:32px; margin:0; border-width:2px; border-radius:5px; position:relative; }
+  .st .k input::after,td.tk input::after { content:""; position:absolute; inset:-8px; }
+  .st td { padding-top:8px; padding-bottom:8px; }
+}
+/* Phone: row, stitches and boxes on one line, the text under it. */
+@media screen and (max-width:820px) {
+  .st:not(.hd) tr:has(.k),tr:has(td.tk) { display:flex; flex-wrap:wrap; align-items:center; border-bottom:1px solid var(--line); padding:10px 0; }
+  .st:not(.hd) table,.st:not(.hd) tbody,table:has(td.tk),table:has(td.tk) tbody { display:block; }
+  .st:not(.hd) tr:has(.k) td,tr:has(td.tk) td { border:0; padding:0; }
+  .st:not(.hd) td:has(.f),.st:not(.hd) .f { display:contents; }
+  .st .k { order:1; margin-left:auto; max-width:176px; min-height:32px; }
+  .st:not(.hd) .f > div:first-child { order:2; flex:0 0 100%; padding-top:6px; }
+  .st:not(.hd),.t2 .st:not(.hd),.t3 .st:not(.hd) { font-size:15px; } .st > div > b { font-size:16px; } .st td.n,.t3 .st:not(.hd) td.n { font-size:20px; line-height:24px; } .st td.r { width:76px; } .st.hd td.r { width:76px; }
+  tr:has(td.tk) td.rw { width:128px; padding-right:8px; } tr:has(td.tk) td.num { width:auto; min-width:44px; padding-right:8px; }
+  tr:has(td.tk) td.tk { order:1; width:auto; max-width:176px; margin-left:auto; padding:0; } td.tk div { justify-content:flex-end; }
+  tr:has(td.tk) td:last-child { order:2; flex:0 0 100%; padding-top:8px; }
+}
+@media screen and (max-width:600px) { .wide { display:none; } .nar { display:block; } .nar svg { width:100%; max-width:440px; margin:0 auto; } }
+/* Dark theme: true black with neutral grays. "screen" only, so print never sees it. */
+@media screen {
+  .tools { column-gap:12px; } .tools input { width:80px; } #size { max-width:290px; } .tools button { padding-left:14px; padding-right:14px; }
+  #theme,#clear { background:transparent; color:#fff; box-shadow:inset 0 0 0 1.5px #ffffff8c; padding:8px 12px; min-width:112px; }
+  [data-theme=dark] { color-scheme:dark; --ink:#e2e2e2; --soft:#9c9c9c; --line:#292929; --heel:#e0aa33; --heel2:#b98a26; --yarn:#ff6a4a; --mark:#3fae66;
+    --c-ink:#e2e2e2; --c-soft:#9c9c9c; --c-wool:#292929; --c-wool2:#5c5c5c; --c-heel:#e0aa33; --c-heelb:#c08f27; --c-heel2:#7a5810; --c-toe:#3476b5; --c-toeb:#234a70; --c-yarn:#ff6a4a; --c-dot:#e04a2a; --c-mark:#3fae66; --c-cut:#000; --c-onink:#000; }
+  [data-theme=dark] body { background:#000; }
+  [data-theme=dark] .page { background:#000; box-shadow:0 0 0 1px #262626; }
+  [data-theme=dark] .tools { background:#121212; color:#e2e2e2; box-shadow:0 1px 0 #2e2e2e; }
+  [data-theme=dark] .tools :is(select,input) { background:#262626; color:#f0f0f0; }
+  [data-theme=dark] .tools button:not(#theme,#clear) { color:#000; }
+  [data-theme=dark] :is(#theme,#clear) { color:#e2e2e2; box-shadow:inset 0 0 0 1.5px #5c5c5c; }
+  [data-theme=dark] :is(td.tk,.st) input:not(:checked) { background:#000; border-color:#8a8a8a; }
+  [data-theme=dark] .bx:not([aria-checked=true]) { fill:#000; stroke:#8a8a8a; }
+  [data-theme=dark] .steps li::before { color:#000; }
+  [data-theme=dark] .j { background:#e04a2a; }
+  [data-theme=dark] a.v:hover { background:#3a2b08; }
+}
+</style>
+</head>
+<body>
+<form class="tools" onsubmit="return false">
+  <label>Who is it for<select id="size"></select></label>
+  <label>Yarn<select id="y"><option value="m">Milk cotton, standard</option><option value="c">Milk cotton, thicker</option><option value="w">Wool, as in the video</option></select></label>
+  <label>Stitches in 10 cm<input id="g" type="number" min="16" max="30" step="1" value="23"></label>
+  <label>Rows in 10 cm<input id="r" type="number" min="24" max="46" step="1" value="34"></label>
+  <label>Width<select id="x"><option value="0">Normal</option><option value="2">Wider, 2 more rows</option><option value="4">Wider, 4 more rows</option></select></label>
+  <button type="button" onclick="print()">Print</button>
+  <button type="button" id="theme">Light mode</button>
+  <button type="button" id="clear" hidden>Clear ticks</button>
+</form>
+<main id="out"></main>
+<script>
+// ---------- Numbers ----------
+// Video gauge: 23 stitches in 10 cm (she says it). 34 rows in 10 cm (measured from the ruler shown at 2:17).
+const G0 = 23, R0 = 34;
+// Milk cotton with a 4.5 to 5 mm hook, measured on a real 40 chain sock: 22 stitches and 30 rows in 10 cm.
+const GC = 22, RC = 30;
+const gauge = z => z.cotton ? [GC, RC] : [G0, R0];
+// The yarns to choose from, with stitches and rows in 10 cm. The sizes are planned at the gauge above and recalculated for these.
+// Standard milk cotton (thinner, so shorter rows): measured on a finished 67 chain, 45 row sock, 6.9 cm wide flat.
+const YARNS = { m: { name: 'Standard milk cotton', cotton: true, g: [GC, 33] }, c: { name: 'Thicker milk cotton', cotton: true, g: [GC, RC] }, w: { name: 'Wool', cotton: false, g: [G0, R0] } };
+// Fc = stitches toe to heel point in cotton (92% of the foot length, corrected with 2 real cotton socks),
+// F = the same in stretchy wool, leg = stitches heel point to opening, H = heel stitches,
+// T = toe steps, a = full rows at the start, M = full rows on top of the foot
+const KIDS = [
+  ['2 to 3 months', 'EU 15-16', 9, 19, 17, 21, 8, 2, 3, 8],
+  ['6 to 12 months', 'EU 17-18', 10.5, 22, 19, 25, 8, 2, 3, 10],
+  ['1 year', 'EU 20', 12, 25, 21, 28, 8, 3, 3, 6],
+  ['2 years', 'EU 22', 13, 28, 23, 32, 8, 3, 3, 10],
+  ['3 years', 'EU 24-25', 15, 32, 27, 34, 10, 3, 5, 8],
+  ['4 years', 'EU 27', 16.7, 35, 30, 36, 10, 3, 5, 10],
+  ['5 years', 'EU 29', 17.8, 38, 32, 38, 12, 3, 5, 12],
+  ['6 to 7 years', 'EU 31', 19.4, 41, 34, 40, 12, 4, 5, 8],
+  ['8 to 9 years', 'EU 33', 20.6, 44, 37, 40, 12, 4, 5, 8],
+  ['10 to 12 years', 'EU 35', 21.9, 46, 39, 40, 14, 4, 5, 10]
+].map(k => ({ name: k[0], eu: k[1], cm: k[2], Fc: k[3], F: k[4], leg: k[5], H: k[6], T: k[7], a: k[8], M: k[9], kid: true }));
+const ADULTS = [];
+for (let s = 36; s <= 46; s++) ADULTS.push({ name: 'EU ' + s, eu: 'EU ' + s, cm: null, Fc: Math.round((22.5 + (s - 36) * 2 / 3) * .92 * 2.3), F: 40 + s - 36, leg: 40, H: 14, T: 4, a: 5, M: 10, kid: false });
+const SIZES = KIDS.concat(ADULTS);
+const pick = (z, cotton) => ({ ...z, F: cotton ? z.Fc : z.F, cotton });
+
+function plan(z, g, r, extra) {
+  const [g0, r0] = gauge(z), gs = g / g0, rs = r / r0, even = n => 2 * Math.round(n / 2), odd = n => 2 * Math.round((n - 1) / 2) + 1;
+  const F = Math.round(z.F * gs), leg = Math.round(z.leg * gs);
+  let H = Math.max(4, even(z.H * gs));
+  const target = even((2 * z.a + 8 * z.T + 4 + z.M) * rs);
+  let T = Math.max(2, Math.round(z.T * rs)), a = Math.max(3, odd(z.a * rs)), M = target - 2 * a - 8 * T - 4;
+  while (M < 4 && (T > 2 || a > 3)) { if (T > 2) T--; else a -= 2; M = target - 2 * a - 8 * T - 4; }
+  while (M > 2 * a + 6) { a += 2; M -= 4; }
+  M = Math.max(4, M);
+  while (F - H - 2 * T < 3 && T > 2) { T--; M += 8; }
+  M += extra;
+  const C = leg - H, N = F + leg, L = N - H, R = 2 * a + 8 * T + 4 + M;
+  const p = { z, g, r, F, H, T, a, M, C, N, L, R };
+  p.rHeel1 = a + 2; p.rClose1 = a + 2 * T + 1; p.rTop = a + 4 * T + 3; p.rDown = p.rTop + M;
+  p.rClose2 = p.rDown + 2 * T; p.rUp2 = p.rClose2 + 2; p.rHeel2 = p.rUp2 + 2 * T - 2; p.rLast = R - 1;
+  return p;
+}
+// ---------- Drawings ----------
+// Each color has the light (print) value as fallback. Only the dark screen theme sets the --c-* names.
+const col = Object.fromEntries(Object.entries({ ink:'#20303a', soft:'#5b6b74', wool:'#e6ebe9', wool2:'#c3cecb', heel:'#f2b632', heelb:'#f7cb66', heel2:'#d08f0c', toe:'#2f6da8', toeb:'#bcd3e8', yarn:'#d9482b', dot:'#d9482b', mark:'#2c8f4e', cut:'#fff', onink:'#fff' }).map(([k, c]) => [k, `var(--c-${k},${c})`]));
+const T_ = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-size="${o.s || 15}" text-anchor="${o.a || 'start'}" font-weight="${o.w || 400}" style="fill:${o.f || col.ink}">${s}</text>`;
+const svg = (w, h, body, label) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${body}</svg>`;
+const DEFS = `<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="${col.ink}"/></marker></defs>`;
+const arrow = (d, o = {}) => `<path d="${d}" fill="none" stroke="${o.c || col.ink}" stroke-width="${o.w || 2.5}" marker-end="url(#ah)" stroke-linejoin="round"/>`;
+const dot = (x, y, r = 6) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${col.dot}" stroke="${col.cut}" stroke-width="1.5"/>`;
+function soft(pts, r) { // line with rounded corners
+  let d = `M${pts[0]}`;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [a, b, c] = [pts[i - 1], pts[i], pts[i + 1]], u = (p, q) => { const l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, k = Math.min(r, l / 2) / l; return [p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k]; };
+    d += `L${u(b, a)}Q${b} ${u(b, c)}`;
+  }
+  return d + `L${pts[pts.length - 1]}`;
+}
+const box = (x, y, key, hit, k = 17) => `<rect class="bx" data-b="${key}" role="checkbox" aria-checked="false" aria-label="done" tabindex="0" x="${x}" y="${y}" width="${k}" height="${k}" rx="3"/><rect class="hit" data-b="${key}" x="${hit[0]}" y="${hit[1]}" width="${hit[2]}" height="${hit[3]}" fill="none" pointer-events="all"/>`;
+// Every drawing is made twice: wide (print, computer) and narrow (phone). CSS shows one of them.
+const fig = (f, max, more = '') => `<div class="fig"${max ? ` style="${more}max-width:${max}px"` : ''}><div class="wide">${f(false)}</div><div class="nar">${f(true).replaceAll('id="ah"', 'id="ahn"').replaceAll('url(#ah)', 'url(#ahn)')}</div></div>`;
+let uid = 0;
+// Side view of the finished sock, drawn from the real numbers. Heel point is (0,0), cm units times s.
+function sockShape(p, s, on) {
+  const foot = p.F / p.g * 10 * s, leg = (p.C + p.H) / p.g * 10 * s, W = p.R / 2 / p.r * 10 * s, rh = 10 / p.r * s, h = p.H / p.g * 10 * s, d0 = (p.a + 1) * rh, tl = 2 * p.T / p.g * 10 * s + W * .16;
+  const line = d => { if (d <= d0) return [[-foot, -d], [-d, -d], [-d, -leg]]; const k = (d - d0) * .414; const q = Math.min(d0 + h + k, leg * .95); return [[-foot, -d], [-Math.max(q, d), -d], [-d, -Math.max(q, d)], [-d, -leg]]; };
+  const top = line(W), t = Math.max(W * .3, Math.min(W * .55, foot + top[1][0] - W * .12)), id = 'c' + (++uid);
+  const outline = `M0 ${-leg}L0 ${-W * .36}Q0 0 ${-W * .36} 0L${-foot + t} 0C${-foot - t / 3} 0 ${-foot - t / 3} ${-W * .8} ${-foot + t} ${-W * .84}` + soft([[-foot + t, -W * .84], ...top.slice(1)], W * .6).replace(/^M/, 'L') + 'Z';
+  let o = `<clipPath id="${id}"><path d="${outline}"/></clipPath><path d="${outline}" fill="${col.wool}"/><g clip-path="url(#${id})">`;
+  if (on.has('top')) o += `<path d="${soft(line((p.a + 2 * p.T + 1) * rh), W * .3)}L${-W} ${-leg}L${-W} ${-leg}L${-foot} ${-W * 1.1}Z" fill="${col.ink}" opacity=".32"/>`;
+  if (on.has('sole')) o += `<path d="${soft(line(d0 / 2), W * .2)}" fill="none" stroke="${col.ink}" opacity=".5" stroke-width="${d0}"/>`;
+  if (on.has('toe')) o += `<rect x="${-foot - 40}" y="${-W}" width="${tl + 40}" height="${W}" fill="${col.toe}"/>`;
+  if (on.has('heel')) o += `<path d="M${-d0 - h} ${-d0}L${-d0} ${-d0}L${-d0} ${-d0 - h}Z" fill="${col.heel}"/>`;
+  if (on.lines) {
+    for (let d = rh * 2; d < W - rh; d += rh * 2) if (Math.abs(d - d0) > rh * .6) o += `<path d="${soft(line(d), W * .22)}" fill="none" stroke="${col.wool2}" stroke-width="1.3"/>`;
+    for (let i = 1; i < p.H / 2; i++) { const y = i * h / (p.H / 2); o += `<path d="M${-d0 - h + y} ${-d0 - y}H${-d0}" stroke="${col.heel2}" stroke-width="1.6"/>`; }
+  }
+  o += '</g>' + `<path d="${outline}" fill="none" stroke="${col.ink}" stroke-width="${on.lines ? 2.2 : 3}" stroke-linejoin="round"/>`;
+  if (on.has('seam')) o += `<path d="${soft([[-foot + t * .6, 0], [0, 0], [0, -leg]], W * .36)}" fill="none" stroke="${col.yarn}" stroke-width="${on.lines ? 4 : 6}" stroke-dasharray="${on.lines ? '9 6' : '9 5'}"/>`;
+  if (on.has('close')) o += `<path d="M${-foot + t * .5} ${-W * .06}C${-foot - t * .28} ${-W * .1} ${-foot - t * .28} ${-W * .74} ${-foot + t * .5} ${-W * .82}" fill="none" stroke="${col.yarn}" stroke-width="7"/>`;
+  return { o, foot, leg, W, h, d0, tl, t };
+}
+const BASE = { ...plan(ADULTS[0], G0, R0, 0), F:55, C:25, H:13, r:38 }; // drawing only: a sock on a foot, not flat on the table
+function mini(...z) { const k = sockShape(BASE, 5.1, new Set(z)); return svg(136, 100, `<g transform="translate(130,94)">${k.o}</g>`, 'Small sock, colored part: ' + z.join(', ')); }
+function bigSockNar() {
+  const p = BASE, s = 238 / (p.F / p.g * 10), on = new Set(['toe', 'heel', 'seam']); on.lines = true;
+  const k = sockShape(p, s, on), X = 254, Y = k.leg + 30, lx = X + 22, lead = (x1, y1, x2, y2) => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${col.ink}" stroke-width="1.2"/>`;
+  let o = DEFS + `<g transform="translate(${X},${Y})">${k.o}<circle cx="${-k.W * .09}" cy="${-k.W * .09}" r="6.5" fill="${col.mark}" stroke="${col.cut}" stroke-width="2"/></g>`;
+  o += T_(X - k.W / 2, Y - k.leg - 11, 'Opening', { a:'middle', w:600, s:14 }) + T_(X - k.foot + k.tl * .5, Y - k.W / 2 + 5, 'Toe', { a:'middle', w:600, s:14, f:'#fff' }) + T_(lx, Y - k.leg * .8, 'Leg', { w:600, s:14 });
+  const hy = Y - k.d0 - k.h * .4, t = Y - 74; o += lead(X - k.d0 - k.h * .2, hy, lx - 4, t - 4) + T_(lx, t, 'Heel wedge', { w:600, s:14 }) + T_(lx, t + 16, 'one on', { s:13 }) + T_(lx, t + 31, 'each side', { s:13 });
+  o += lead(X - k.W * .09 + 7, Y - k.W * .09 + 1, lx - 4, Y - 1) + T_(lx, Y + 4, 'Heel point', { w:600, s:14 }) + T_(lx, Y + 20, 'your marker', { s:13 }) + T_(lx, Y + 35, 'goes here', { s:13 });
+  const sx = X - k.foot * .55; o += lead(sx, Y + 3, sx, Y + 16) + T_(sx, Y + 32, 'Seam: under the foot and up the back', { a:'middle', w:600, s:13.5 }) + T_(sx, Y + 50, 'the first row meets the last row here', { a:'middle', s:13 });
+  const ty = Y - k.W - 24; o += arrow(`M${X - k.W - 16} ${ty}H${X - k.foot + 14}`) + T_(X - k.foot + 14, ty - 11, 'Rows run this way', { w:600, s:14 });
+  return svg(360, Y + 58, o, 'Side view of the finished sock with toe, heel wedge, heel point, leg and seam');
+}
+function bigSock(p, m) {
+  if (m) return bigSockNar();
+  p = BASE;
+  const f = p.F / p.g * 10, l = (p.C + p.H) / p.g * 10, s = Math.min(436 / f, 360 / l), on = new Set(['toe', 'heel', 'seam']); on.lines = true;
+  const k = sockShape(p, s, on), X = 474, Y = k.leg + 34, H = Y + 62, c = p.r;
+  let o = DEFS + `<g transform="translate(${X},${Y})">${k.o}<circle cx="${-k.W * .09}" cy="${-k.W * .09}" r="8" fill="${col.mark}" stroke="${col.cut}" stroke-width="2"/></g>`;
+  const lead = (x1, y1, x2, y2) => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${col.ink}" stroke-width="1.3"/>`;
+  o += T_(X - k.W / 2, Y - k.leg - 12, 'Opening', { a:'middle', w:600 });
+  o += T_(X - k.foot + k.tl * .47, Y - k.W / 2 + 5, 'Toe', { a:'middle', w:600, f:'#fff' });
+  o += T_(X + 24, Y - k.leg * .8, 'Leg', { w:600 });
+  const hy = Y - k.d0 - k.h * .34; o += lead(X - k.d0 - k.h * .2, hy, X + 20, hy) + T_(X + 24, hy - 3, 'Heel wedge', { w:600 }) + T_(X + 24, hy + 16, 'one on each side', { s:13.5 });
+  o += lead(X - k.W * .09 + 8, Y - k.W * .09 + 3, X + 20, Y + 1) + T_(X + 24, Y + 6, 'Heel point', { w:600 }) + T_(X + 24, Y + 25, 'your marker goes here', { s:13.5 });
+  const sx = X - k.foot * .5; o += lead(sx, Y + 3, sx, Y + 18) + T_(sx, Y + 34, 'Seam: under the foot and up the back', { a:'middle', w:600 }) + T_(sx, Y + 53, 'the first row meets the last row here', { a:'middle', s:13.5 });
+  const ty = Y - k.W - 34; if (k.foot - k.W > 130) o += arrow(`M${X - k.W - 22} ${ty}H${X - k.foot + 24}`) + T_(X - k.foot + 24, ty - 12, 'Rows run this way', { w:600 });
+  return svg(640, H, o, 'Side view of the finished sock with toe, heel wedge, heel point, leg and seam');
+}
+// The fabric strip, foot to the left and leg going up, with the heel wedge in the corner.
+function heel1(p, close, m) {
+  const n = p.H / 2, u = m ? Math.min(12, 120 / p.H) : Math.min(22, 300 / p.H), rh = m ? 22 : Math.min(24, 252 / p.H), x1 = m ? 316 : 520, sh = m ? 30 : 44, wy = p.H * rh, y0 = 74 + wy, x0 = m ? 36 : 60;
+  let o = DEFS;
+  o += `<path d="M${x0} ${y0}H${x1}V${28}H${x1 + sh}V${y0 + sh - 12}Q${x1 + sh} ${y0 + sh} ${x1 + sh - 12} ${y0 + sh}H${x0}Z" fill="${col.wool}" stroke="${col.wool2}"/>`;
+  for (let i = 1; i < 3; i++) { const d = i * sh / 3; o += `<path d="M${x0} ${y0 + d}H${x1 + d}V28" fill="none" stroke="${col.wool2}" stroke-width="1.5"/>`; }
+  o += `<path d="M${x0} ${y0 + sh}H${x1 + sh - 12}Q${x1 + sh} ${y0 + sh} ${x1 + sh} ${y0 + sh - 12}V28" fill="none" stroke="${col.yarn}" stroke-width="4"/>`;
+  for (let j = 0; j < n; j++) {
+    const k = p.H - 2 * j, y = y0 - (j + 1) * 2 * rh, x = x1 - k * u;
+    o += `<rect x="${x}" y="${y}" width="${k * u}" height="${2 * rh}" fill="${j % 2 ? col.heelb : col.heel}"/>`;
+    for (let c = 0; c <= k; c++) o += `<path d="M${x + c * u} ${y}v${2 * rh}" stroke="${col.cut}" stroke-width="1.2"/>`;
+    o += `<path d="M${x} ${y + rh}H${x1}" stroke="${col.cut}" stroke-width="1.2"/><path d="M${x} ${y}H${x1}M${x} ${y}v${2 * rh}" stroke="${col.heel2}" stroke-width="2"/>`;
+    if (!close) {
+      const hit = [x - (m ? 180 : 230), y, m ? 176 : 226, 2 * rh], b2 = c => `<tspan font-weight="700" font-size="17">${c}</tspan>`;
+      if (m) o += (k > 2 ? T_(x - 38, y + rh + 5, `${b2(k)} to the toe, ${b2(k)} back`, { a:'end', s:14 }) : T_(x - 38, y + rh - 4, `${b2(2)} to the toe, then`, { a:'end', s:14 }) + T_(x - 38, y + rh + 14, `${b2(p.C + 2)} up to the opening`, { a:'end', s:14 })) + box(x - 31, y + rh - 11, 'a' + k, hit, 22);
+      else o += box(x - 28, y + rh - 8, 'a' + k, hit) + T_(x - 38, y + rh + 6, k > 2 ? `<tspan font-weight="700" font-size="19">${k}</tspan> to the toe, <tspan font-weight="700" font-size="19">${k}</tspan> back` : `<tspan font-weight="700" font-size="19">2</tspan> to the toe, then <tspan font-weight="700" font-size="19">${p.C + 2}</tspan> up to the opening`, { a:'end' });
+    }
+  }
+  if (!close) for (let j = 0; j < n; j++) o += dot(x1, y0 - (j + 1) * 2 * rh, 6.5);
+  const mk = `<circle cx="${x1 - 6}" cy="${y0 + 8}" r="8" fill="${col.mark}" stroke="${col.cut}" stroke-width="2"/>`;
+  if (!close && m) {
+    const c = y0 + sh + 24;
+    o += arrow(`M${x0 + 10} ${y0 + 9}H${x1 - 24}`) + mk + T_(x0, c, `Start: row ${p.rHeel1} comes from the toe,`, { w:600, s:14 }) + T_(x0, c + 19, `${p.F - 2} stitches to the marker, then 2 more`, { w:600, s:14 });
+    o += T_(x0, c + 43, `Green: marker, stitch ${p.F}`, { w:600, s:14, f:col.mark }) + T_(x0, c + 62, 'Each red dot is a join', { s:14 });
+  } else if (!close) {
+    o += arrow(`M${x0 + 10} ${y0 + 9}H${x1 - 24}`) + T_(x0, y0 + sh + 25, `Start: row ${p.rHeel1} comes from the toe, ${p.F - 2} stitches to the marker, then 2 more`, { w:600 }) + mk;
+    o += `<path d="M${x1 + 1} ${y0 + 14}L${x1 + sh + 14} ${y0 + 14}" stroke="${col.mark}" stroke-width="2"/>` + T_(x1 + sh + 18, y0 + 11, 'Marker,', { w:600, f:col.mark }) + T_(x1 + sh + 18, y0 + 30, `stitch ${p.F}`, { w:600, f:col.mark });
+    o += T_(x1 + sh + 18, y0 - wy + 6, 'Each red dot', { s:14 }) + T_(x1 + sh + 18, y0 - wy + 24, 'is a join', { s:14 });
+  } else {
+    let path = `M${x1 - 9} 34V${y0 - wy - 9}`, num = p.C + 3;
+    for (let j = n - 1; j >= 0; j--) { const k = p.H - 2 * j, y = y0 - (j + 1) * 2 * rh, x = x1 - k * u; path += `H${x - 9}V${j ? y + 2 * rh - 9 : y0 - 9}`; o += dot(x - 1, y + 2 * rh - 3, 6.5) + T_(x - 20, y + 2 * rh - 12, num, { a:'end', w:600, f:col.yarn }); num += 2; }
+    o += arrow(path + `H${x0 + 14}`, { w:3 }) + mk + T_(x1 - 20, 48, `Row ${p.rHeel1 + 1} starts at the opening`, { a:'end', w:600 }) + (m ? T_(x0, y0 + sh + 24, 'It goes on along the foot to the toe.', { w:600, s:14 }) + T_(x0, y0 + sh + 43, 'Leave 2 at the end.', { w:600, s:14 }) : T_(x0, y0 + sh + 25, `It goes on along the foot to the toe. Leave 2 at the end.`, { w:600 }));
+  }
+  o += T_(x1 + sh / 2, 18, 'Leg', { a:'middle', w:600 }) + T_(x0 - 8, y0 + sh / 2 + 5, 'Toe', { a:'end', w:600 });
+  return svg(m ? 360 : 690, y0 + sh + (m ? close ? 52 : 94 : 34), o, close ? 'Row going down the heel steps' : 'Heel one: steps get shorter by 2 stitches, from the corner up');
+}
+function heel2(p, close, m) {
+  const u = m ? Math.min(11, 110 / p.H) : Math.min(22, 300 / p.H), rh = m ? 22 : Math.min(24, 252 / p.H), x1 = m ? 166 : 480, yt = 92, yb = yt + p.H * rh, x0 = m ? 8 : 50, bh = rh * 1.3, lw = m ? 56 : 86, tx = m ? 14 : 15, b2 = c => `<tspan font-weight="700" font-size="${m ? 17 : 19}">${c}</tspan>`;
+  let o = DEFS;
+  o += `<path d="M${x1} 24V${yb}H${x0}V${Math.max(yb - 78, 60)}H${x1 - p.H * u - 26}L${x1 - lw} ${yt - 22}V24Z" fill="${col.wool}"/>`;
+  for (let k = 2, i = 0; k <= p.H; k += 2, i++) {
+    const y = yt + i * 2 * rh, x = x1 - k * u;
+    o += `<rect x="${x}" y="${y}" width="${k * u}" height="${2 * rh}" fill="${i % 2 ? col.heelb : col.heel}"/>`;
+    for (let c = 0; c <= k; c++) o += `<path d="M${x + c * u} ${y}v${2 * rh}" stroke="${col.cut}" stroke-width="1.2"/>`;
+    o += `<path d="M${x} ${y + rh}H${x1}" stroke="${col.cut}" stroke-width="1.2"/><path d="M${x} ${y + 2 * rh}V${y}H${k > 2 ? x + 2 * u : x1}" fill="none" stroke="${col.heel2}" stroke-width="2"/>`;
+    if (!close) o += box(x1 + (m ? 12 : 16), y + rh - (m ? 11 : 8), 'b' + k, [x1 + 3, y, m ? 189 : 205, 2 * rh], m ? 22 : 17) + T_(x1 + 43, y + rh + 6, k === 2 ? `${b2(2)} back` : `${b2(k)} to the toe, ${b2(k)} back`, { s:tx }) + (k > 2 ? dot(x + u * 1.5, y + 2, 6.5) + T_(x + u * .9, y - 5, k - 1, { a:'end', w:600, f:col.yarn }) : '');
+  }
+  o += `<rect x="${x0}" y="${yb}" width="${x1 - x0}" height="${bh}" fill="${col.wool2}"/>` + (m ? T_(x0 + 6, yb - 12, 'Toe', { w:600, s:14 }) : T_(x0 - 6, yb + 5, 'Toe', { a:'end', w:600 })) + T_(x1 - lw / 2, 16, 'Leg', { a:'middle', w:600 });
+  if (!close) {
+    o += arrow(`M${x1 - 10} 32V${yt - 10}`) + `<circle cx="${x1 - 2}" cy="${yt - 4}" r="8" fill="${col.mark}" stroke="${col.cut}" stroke-width="2"/>` + T_(x1 + 14, yt - 38, `Start: ${p.C} from the opening`, { w:600, s:m ? 13 : 15 }) + T_(x1 + 14, yt - 18, `to the marker, then 2 more`, { w:600, f:col.mark, s:m ? 13 : 15 });
+    o += arrow(`M${x1 - 8} ${yb + bh / 2}H${x0 + 8}`) + (m ? T_(x0 + 34, yb + bh + 26, `Last: ${p.F - 2} stitches toward the toe.`, { w:600, s:14 }) + T_(x0 + 34, yb + bh + 45, 'Leave 2 at the end.', { w:600, s:14 }) + box(x0 + 2, yb + bh + 17, 'b0', [0, yb + bh + 6, 300, 46], 22) : T_(x0, yb + bh + 24, `Last: ${p.F - 2} stitches toward the toe. Leave 2 at the end.`, { w:600 }) + box(x0 - 25, yb + bh + 10, 'b0', [x0 - 32, yb + bh + 3, 430, 31])) + dot(x1 - (p.H + .5) * u, yb + bh / 2, 6.5);
+  } else {
+    o += arrow(`M${x0 + 6} ${yb + bh / 2 + 1}H${x1 + 13}V34`, { w:3 });
+    for (let i = 0; i < p.H; i++) o += `<circle cx="${x1 + 1}" cy="${yb - rh * (i + .5)}" r="4.2" fill="${i % 2 ? '#fff' : col.yarn}" stroke="${col.yarn}" stroke-width="2"/>`;
+    const n = (x, y, l, a, b) => tag(x + 10, y - 7, l) + T_(x + 28, y, `<tspan font-weight="700" font-size="21">${a}</tspan> ${b}`);
+    o += n(x0 + (m ? 6 : 70), yb + bh + 26, 'A', p.F - 2, 'from the toe to the corner') + n(x1 + 24, (yt + yb) / 2, 'B', p.H, 'on the heel edge') + T_(x1 + 52, (yt + yb) / 2 + 22, 'red: a bump', { s:14 }) + T_(x1 + 52, (yt + yb) / 2 + 41, 'white: a space', { s:14 }) + n(x1 + 24, 56, 'C', p.C, 'to the opening');
+  }
+  return svg(m ? 360 : 690, yb + bh + (m && !close ? 54 : 36), o, close ? 'Row going around the outside of heel two' : 'Heel two: steps grow by 2 stitches, from the top down');
+}
+const tag = (x, y, l) => `<circle cx="${x}" cy="${y}" r="11" fill="${col.ink}"/>` + T_(x, y + 5, l, { a:'middle', w:700, s:14, f:col.onink });
+// Close-up of the heel edge for part B: a bump, a space, a bump, a space.
+function edgeFig(p, m) {
+  const w = m ? 88 : 128, r = w * .3, y = 68, b = y + 42, k = 3, xr = m ? 316 : 560, xl = xr - k * w, W = m ? 360 : 690; let o = DEFS;
+  o += `<path d="M${xr} ${y + 14}H${W - 4}V${b}H${xr}Z" fill="${col.wool2}"/><path d="M${xl} ${y + 14}H${m ? 4 : 60}V${b}H${xl}Z" fill="${col.heelb}" opacity=".45"/>`;
+  for (let i = 0; i < k; i++) {
+    const c = xr - w * i - w * .36, d = xr - w * i - w * .86;
+    o += `<path d="M${xr - w * i} ${b}V${y + 14}Q${xr - w * i} ${y - 12} ${c} ${y - 12}Q${c - r * 1.15} ${y - 12} ${c - r * 1.15} ${y + 14}H${xr - w * (i + 1)}V${b}Z" fill="${i % 2 ? col.heelb : col.heel}"/>`;
+    o += `<path d="M${c - r * .9} ${y + 6}Q${c} ${y - 8} ${c + r * .9} ${y + 6}" fill="none" stroke="${col.heel2}" stroke-width="5" stroke-linecap="round"/>`;
+    o += dot(c, y + 22, 7) + `<circle cx="${d}" cy="${y + 26}" r="6" fill="#fff" stroke="${col.yarn}" stroke-width="2.5"/>`;
+    o += T_(c, 42, 2 * i + 1, { a:'middle', w:700, s:17 }) + T_(d, 42, 2 * i + 2, { a:'middle', w:700, s:17 });
+  }
+  o += T_(xr - w * .36, b + 18, 'bump', { a:'middle', s:14 }) + T_(xr - w * .86, b + 18, 'space', { a:'middle', s:14 });
+  o += arrow(`M${xr - 4} 18H${xl + 4}`) + (m ? '' : T_(xr + 14, 23, 'Start: the corner', { w:600, s:14 }) + T_(xl - 14, 23, 'Go on to the leg', { a:'end', w:600, s:14 }) + T_(xl - 14, y + 40, `up to ${p.H}`, { a:'end', w:600 }));
+  return svg(W, b + 24, o, 'Close-up of the heel edge: one stitch in each bump, one stitch in each space');
+}
+// Toe edge: which rows stop early and which row climbs back over the steps.
+function toeFig(p, m) {
+  const cols = 2 * p.T + 7, u = m ? 156 / cols : 25, x0 = m ? 56 - 2 * u : 60, xe = x0 + cols * u, rh = p.T > 4 && !m ? 15 : 19, L = p.L; let y = 0, o = '', rows = [];
+  const two = (x, n) => rows.push([n, `Rows ${x}, ${x + 1}`, `${L - n} stitches`]);
+  for (let i = 1; i <= p.T; i++) two(p.rDown + 2 * (i - 1), 2 * i);
+  rows.push([0, `Row ${p.rClose2}`, `${L} stitches`]);
+  for (let i = p.T; i >= 2; i--) two(p.rUp2 + 2 * (p.T - i), 2 * i);
+  rows.forEach((r, i) => {
+    const yy = 4 + i * (rh + 6), x = x0 + r[0] * u, full = r[0] === 0;
+    o += `<rect x="${x}" y="${yy}" width="${xe - x}" height="${rh}" fill="${full ? col.toe : col.toeb}"/>`;
+    for (let c = r[0]; c <= cols; c++) o += `<path d="M${x0 + c * u} ${yy}v${rh}" stroke="${col.cut}" stroke-width="1.5"/>`;
+    if (r[0]) o += T_(x - 9, yy + rh / 2 + 5, `leave ${r[0]}`, { a:'end', s:m ? 13 : 14 });
+    if (full) for (let k = 0; k < p.T; k++) o += dot(x0 + (2 * k + 1.5) * u, yy + rh / 2, 5.5);
+    else { const prev = i && rows[i - 1][0]; if (prev && prev > r[0] && i > p.T) o += dot(x0 + (r[0] + 1.5) * u, yy + rh / 2, 5.5); }
+    o += T_(xe + (m ? 7 : 14), yy + rh / 2 + 5, `<tspan font-weight="700">${r[1]}</tspan>: ${r[2]}`, { s:m ? 13 : 15 });
+    y = yy;
+  });
+  return svg(m ? 360 : 690, y + rh + 28, o + T_(x0, y + rh + 21, 'Toe end', { w:600 }) , 'Rows at the toe: each pair stops 2 stitches earlier, then a full row covers the steps, then rows get longer again');
+}
+function joinFig(m) {
+  const u = m ? 36 : 46, v = 40; let o = DEFS;
+  for (let i = 0; i < 9; i++) o += `<rect x="${20 + i * u}" y="96" width="${u - 3}" height="${v}" rx="7" fill="${col.wool}" stroke="${col.wool2}"/>`;
+  for (let i = 4; i < 9; i++) o += `<rect x="${20 + i * u}" y="53" width="${u - 3}" height="${v}" rx="7" fill="${col.heel}"/>`;
+  o += `<path d="M${18 + 4 * u} 58V90" stroke="${col.yarn}" stroke-width="7" stroke-linecap="round"/>`;
+  o += arrow(`M${20 + 4.6 * u} 26C${20 + 3.8 * u} 26 ${20 + 3.45 * u} 50 ${20 + 3.45 * u} 100`, { w:3 });
+  o += T_(20 + 3.47 * u, 128, '1', { w:700, s:17, a:'middle' }) + T_(20 + 2.47 * u, 128, '2', { w:700, s:17, a:'middle' });
+  if (m) {
+    o += T_(20 + 4.8 * u, 18, 'hook goes under the bar,', { s:14 }) + T_(20 + 4.8 * u, 36, 'then into stitch 1', { s:14 });
+    o += T_(20, 160, 'Yellow = upper row. Gray = row below.', { s:14 }) + T_(20, 180, 'Red = the small bar where the upper row ends.', { s:14, f:col.yarn, w:600 });
+    return svg(360, 188, o, 'Join: hook under the bar and into the stitch below, then one normal stitch');
+  }
+  o += T_(20 + 4.8 * u, 31, 'hook goes under the bar, then into stitch 1', {}) ;
+  o += T_(20 + 9.2 * u, 70, 'Upper row ends here.', {}) + T_(20 + 9.2 * u, 89, 'Red = the small bar.', { f:col.yarn, w:600 }) + T_(20 + 9.2 * u, 121, 'Row below', {});
+  return svg(690, 146, o, 'Join: hook under the bar and into the stitch below, then one normal stitch');
+}
+function seamFig(m) {
+  const N = m ? 3 : 5, x = i => (m ? 54 : 60) + i * 120, q = m ? 1 : 2; let o = DEFS;
+  o += T_(20, 20, 'Starting edge, with the waste yarn', { w:600 }) + T_(20, 206, 'Last row, edge stitches', { w:600 });
+  for (let i = 0; i < N; i++) o += `<path d="M${x(i) - 14} 36v34M${x(i) + 14} 36v34" stroke="${col.wool2}" stroke-width="11" stroke-linecap="round"/><path d="M${x(i) - 40} 172Q${x(i)} 128 ${x(i) + 40} 172" fill="none" stroke="${col.wool2}" stroke-width="11" stroke-linecap="round"/>`;
+  o += `<path d="M20 53${[0, 1, 2, 3, 4].slice(0, N).map(i => `C${x(i) - 40} 78 ${x(i) + 34} 78 ${x(i) + 60} 53`).join('')}" fill="none" stroke="${col.yarn}" stroke-width="4"/>`;
+  const n = (X, Y, t) => `<circle cx="${X}" cy="${Y}" r="13" fill="${col.ink}"/>` + T_(X, Y + 5.5, t, { a:'middle', w:700, f:col.onink });
+  o += `<ellipse cx="${x(q)}" cy="108" rx="26" ry="15" fill="none" stroke="${col.ink}" stroke-width="3"/>` + T_(x(q) + 36, 113, 'loop you just made', { s:14 });
+  o += n(x(q), 53, 'A') + n(x(q) - 44, 108, 'B') + n(x(q) - 22, 160, 'C') + n(x(q + 1) - 22, 160, 'D');
+  return svg(m ? 360 : 690, 214, o, 'Order of the seam: two strands, loop, edge stitch, next edge stitch and back to the loop');
+}
+
+// ---------- Pages ----------
+const J = n => `<span class="join"><i class="j"></i>${n}</span>`;
+// Link to the exact second in the video.
+const v = (t, words) => `<a class="v" href="https://www.youtube.com/watch?v=q-J91pjtGPc&amp;t=${t.split(':').reduce((a, b) => a * 60 + +b, 0)}s" target="_blank" rel="noopener" title="Video ${t}" data-t="${t}">${words}</a>`;
+const row = (name, n, txt, ticks = 1) => `<tr><td class="tk"><div>${'<input type="checkbox" aria-label="done">'.repeat(ticks)}</div></td><td class="rw">${name}</td><td class="num">${n}</td><td>${txt}</td></tr>`;
+const table = r => `<table>${r.join('')}</table>`;
+const list = (f, n, s = 2) => Array.from({ length: n }, (_, i) => J(f + i * s)).join('');
+const head = (title, sub, ...z) => `<div class="top"><div><h2>${title}</h2><div class="sub">${sub}</div></div>${mini(...z)}</div>`;
+let P;
+const page = html => { P.n++; P.html += `<section class="page${P.tight ? ' tight' : ''}">${html}<footer><span>Crochet socks, ${P.label}</span><span>Page ${P.n} of 9</span></footer></section>`; };
+
+function render(p) {
+  const [g0, r0] = gauge(p.z);
+  p.off = plan(p.z, p.g, p.r, 0).R / p.r / (plan(p.z, g0, r0, 0).R / r0) - 1;
+  const { F, H, T, a, M, C, N, L, R } = p, z = p.z, cm = (n, per) => (n / per * 10).toFixed(0), std = p.g === g0 && p.r === r0, video = std && !z.kid && !z.cotton && F === 40 && M === 10;
+  const sizeName = z.kid ? `${z.name} (${z.eu})` : z.name;
+  P = { n:0, html:'', label: sizeName, tight: T > 4 }; uid = 0;
+  const rr = (x, y) => x === y ? `Row ${x}` : y === x + 1 ? `Rows ${x}, ${y}` : `Rows ${x} to ${y}`;
+
+  page(`<h1>Crochet socks, ${z.name}</h1>
+  <p class="lead">${z.kid ? `${z.eu}, foot about ${z.cm} cm. One flat piece, side to side, then one seam.` : 'You crochet one flat piece, side to side. Then you sew one seam.'}</p>
+  ${fig(m => bigSock(p, m))}
+  <div class="facts"><div><b>${N}</b>chains to start</div><div><b>${R - 1}</b>rows, then the seam</div><div><b>${cm(F, p.g)} + ${cm(C + H, p.g)} cm</b>foot + leg, from the heel point</div><div><b>${(R / 2 / p.r * 10).toFixed(1)} cm</b>wide when flat. It stretches.</div></div>
+  <h3>The whole sock in 8 steps</h3>
+  <p style="margin-bottom:6px">Know the steps already? Page 2 is the short version, with everything on one page.</p>
+  <ol class="road">
+  <li>${mini('sole')}<b>1. Start</b><span>Rows 1 to ${a + 1}, page 4</span></li>
+  <li>${mini('heel')}<b>2. Heel one</b><span>Row ${p.rHeel1}, page 4</span></li>
+  <li>${mini('toe')}<b>3. Toe, first side</b><span>Rows ${p.rHeel1 + 1} to ${p.rTop - 1}, page 5</span></li>
+  <li>${mini('top')}<b>4. Top of the foot</b><span>Rows ${p.rTop} to ${p.rDown - 1}, page 6</span></li>
+  <li>${mini('toe')}<b>5. Toe, second side</b><span>Rows ${p.rDown} to ${p.rHeel2 - 1}, page 6</span></li>
+  <li>${mini('heel')}<b>6. Heel two</b><span>Row ${p.rHeel2}, page 7</span></li>
+  <li>${mini('sole')}<b>7. Last rows</b><span>Rows ${p.rHeel2 + 1} to ${R - 1}, page 8</span></li>
+  <li>${mini('seam', 'close')}<b>8. Sew</b><span>Seam and toe, page 9</span></li>
+  </ol>`);
+
+  // Page 2: everything in one table, for people who already know the steps.
+  const nn = (x, y) => x === y ? `${x}` : y === x + 1 ? `${x}, ${y}` : `${x} to ${y}`, evens = (x, y) => Array.from({ length: Math.max(0, (y - x) / 2 + 1) }, (_, i) => x + 2 * i);
+  const ln = (x, y, n, t) => `<tr><td class="r">${x ? nn(x, y) : ''}</td><td class="n">${n}</td><td><div class="f"><div>${t}</div><div class="k">${x ? '<input type="checkbox" aria-label="done">'.repeat(y - x + 1) : ''}</div></div></td></tr>`;
+  const st = (c, name, pg, ...l) => `<div class="st" style="border-color:${c}"><div><b>${name}</b><span>page ${pg}</span></div><table>${l.join('')}</table></div>`;
+  const s3 = [ln(p.rHeel1 + 1, p.rHeel1 + 2, L - 4, `${v('21:14','Down the heel steps')} ${list(C + 3, H / 2)} Leave 2 more at the toe.`)], s5 = [];
+  for (let i = 3; i <= T; i++) s3.push(ln(a + 2 * i - 1, a + 2 * i, L - 2 * i, i === 3 ? `${v('24:18','Leave 2 more')} at the toe.` : 'Leave 2 more at the toe.'));
+  s3.push(ln(p.rClose1, p.rClose1 + 1, L, `${v('26:08','Over all the toe steps')} ${list(L - 2 * T + 1, T)}`));
+  for (let i = T; i >= 1; i--) { const x = p.rClose1 + 2 + 2 * (T - i); s3.push(ln(x, x + 1, L - 2 * i, i === T ? `${v('27:32', `Leave ${2 * T} at the toe`)}.` : `${i === T - 1 ? v('29:21', '2 longer') : '2 longer'} ${J(L - 2 * i - 1)}`)); }
+  for (let i = 1; i <= T; i++) { const x = p.rDown + 2 * (i - 1); s5.push(ln(x, x + 1, L - 2 * i, i === 1 ? `${v('34:15','Leave 2 at the toe')}.` : 'Leave 2 more at the toe.')); }
+  s5.push(ln(p.rClose2, p.rClose2 + 1, L, `${v('37:51','Over all the toe steps')} ${list(L - 2 * T + 1, T)}`));
+  for (let i = T; i >= 2; i--) { const x = p.rUp2 + 2 * (T - i); s5.push(ln(x, x + 1, L - 2 * i, i === T ? `${v('39:05', `Leave ${2 * T} at the toe`)}.` : `${i === T - 1 ? v('40:21', '2 longer') : '2 longer'} ${J(L - 2 * i - 1)}`)); }
+  page(`<div class="short${T > 4 ? ' t3' : T > 3 || p.H > 10 ? ' t2' : ''}"><h2>Short version: everything you need on one page</h2>
+  <p class="sub">${sizeName}, ${z.yarn.toLowerCase()}, ${p.g} stitches and ${p.r} rows in 10 cm. Use this page when you know the steps. If not, follow pages 3 to 9. Underlined words open the video.</p>
+  <ul><li>Slip stitch in the back loop only. Chain 1 and turn after every row.</li><li>Even rows end at the toe, odd rows start there. In a pair like ${p.rClose1}, ${p.rClose1 + 1} the second row is the way back.</li><li>${J(C + 3)} = stitch ${C + 3} is a join. The stitch after it is normal.</li></ul>
+  <div class="st hd"><div>Step</div><table><tr><td class="r">Row</td><td class="n">Stitches</td><td><div class="f"><div></div><div>Done</div></div></td></tr></table></div>
+  ${st(col.soft, '1. Start', 4, ln(0, 0, N, `${v('4:35','Chain, with waste yarn')}.`), ln(1, a, N, `${v('5:41','Full rows, main yarn')}.`), ln(a + 1, a + 1, N - 2, `${v('8:44','Leave 2 at the toe')}. ${v('9:15','Marker')} on stitch <b>${F}</b> from the toe.`))}
+  ${st(col.heel, '2. Heel one', 4, ln(p.rHeel1, p.rHeel1, F - 2, `to the marker, then ${v('10:31','2 more')}. ${v('10:40','Turn, no chain, skip 2')}.<br><b>${evens(4, H).reverse().join(', ')}</b>: each one to the toe and ${v('12:03','back')}, then <i class="j"></i>${v('12:52','join + 1')}, turn, no chain, skip 2.<br><b>2</b> ${v('18:51','to the toe')}, chain 1, turn, then <b>${C + 2}</b> ${v('19:07','up to the opening')} ${J(3)}`))}
+  ${st(col.toe, '3. Toe, first side', 5, ...s3)}
+  ${st(col.soft, '4. Top of the foot', 6, ln(p.rTop, p.rTop, L, `${v('32:58','To the toe end')} ${J(L - 1)}`), ln(p.rTop + 1, p.rDown - 1, L, 'Full rows.'))}
+  ${st(col.toe, '5. Toe, second side', 6, ...s5)}
+  ${st(col.heel, '6. Heel two', 7, ln(p.rHeel2, p.rHeel2, C, `from the opening: ${v('41:49','marker here')}, then ${v('43:17','2 more')}. ${v('43:30','<b>2</b> back')}. Chain 1 at every turn.<br><b>${evens(4, H).join(', ')}</b>: each one ${v('44:05','to the toe')} and back ${list(3, H / 2 - 1)}<br><b>${F - 2}</b> ${v('50:44','toward the toe')} ${J(H + 1)}${J(F - 3)} Leave 2.`))}
+  ${st(col.soft, '7. Last rows', 8, ln(p.rHeel2 + 1, p.rHeel2 + 1, N - 2, `${F - 2} from the toe, ${H} on the ${v('54:43','heel edge')}, ${C} to the opening.`), ln(p.rHeel2 + 2, p.rHeel2 + 2, N, `${v('57:23','To the toe end')} ${J(N - 1)}`), ...(R - 1 > p.rHeel2 + 2 ? [ln(p.rHeel2 + 3, R - 1, N, R - 1 > p.rHeel2 + 3 ? 'Full rows.' : 'Full row.')] : []))}
+  ${st(col.yarn, '8. Sew', 9, `<tr><td>${v('59:28','Long seam')} from the opening to the toe. ${v('1:05:27','Pull out the waste yarn')}. ${v('1:06:03','Whip stitch the toe')} closed on the wrong side.</td></tr>`)}
+  </div>`);
+
+  page(`${head('Before you start', 'Yarn, size and the 3 things you do again and again', 'sole')}
+  <div class="cols"><div><h3 style="margin-top:0">You need</h3><ul><li>Yarn. The video uses wool with nylon, 250&nbsp;m per 100&nbsp;g.</li><li>${z.cotton ? '4.5 to 5 mm hook' : '4 mm hook, or the size that suits your yarn'}</li><li>Smooth waste yarn in another color</li><li>Tapestry needle, scissors, 2 stitch markers</li></ul></div>
+  <div><h3 style="margin-top:0">This page is made for</h3><ul><li><b>${z.yarn}</b>${z.cotton ? '' : ' yarn'}</li><li><b>${p.g} stitches</b> in 10 cm</li><li><b>${p.r} rows</b> in 10 cm</li>${z.kid ? `<li>Foot about <b>${z.cm} cm</b> long</li>` : ''}</ul><p style="margin-top:8px">${video ? 'All stitch numbers are the ones in the video.' : z.kid ? `Kids sizes are not in the video. They come from foot charts${z.cotton ? ', corrected with 2 real cotton socks' : ''}. Measure the foot first.` : z.cotton ? 'The foot is longer than in the video, because cotton stretches less than wool. Not tested yet for adults.' : std ? 'The video shows EU 36 and says to add 1 chain for each size up. The other numbers follow from that.' : 'The numbers are recalculated from the video for your yarn.'}</p></div></div>
+  <div class="note"><p><b>Check your yarn first.</b> ${v('2:04','Make a small test piece')}: 25 stitches, 20 rows. Count the stitches and the rows in 10 cm. If they are not ${p.g} and ${p.r}, type yours at the top of the web page and print again.</p>
+  <p>Cotton stretches less than wool. If the sock is hard to pull over the heel, choose Wider. Try the piece on the foot after heel one.</p>${z.yarn === YARNS.m.name ? '<p class="stretch"><b>This yarn stretches about one third.</b> A 67 chain, 45 row sock pulled by hand: from 25 to 33 cm long, from 6.9 to 9.2 cm wide (flat). On a foot it stretches less.</p>' : ''}</div>
+  ${Math.abs(p.off) > .07 ? `<div class="note" style="border-color:var(--yarn)"><p><b>Your yarn does not fit this size well.</b> The sock will be about ${Math.round(Math.abs(p.off) * 100)}% ${p.off > 0 ? 'wider' : 'narrower'} than it should. Use thinner yarn, a smaller hook or another size.</p></div>` : ''}
+  <h3>Every row</h3>
+  <ul><li>Chain 1, turn, first slip stitch in the 2nd chain from the hook. The chain 1 does not count.</li><li>Slip stitch in the <b>back loop only</b>, always.</li><li>Even rows end at the toe. Odd rows start at the toe. The starting tail hangs at the toe.</li></ul>
+  <h3>The join <i class="j" style="margin-left:4px"></i></h3>
+  <p>Where a shorter row ended there is a step. ${v('12:52','The join')} closes the hole. One step is always 2 stitches: the join, then a normal stitch.</p>
+  ${fig(joinFig, Math.abs(p.off) > .07 ? 470 : 690)}
+  <p>${J(C + 3)} in this pattern means: stitch ${C + 3} of the row is a join.</p>`);
+
+  page(`${head('Steps 1 and 2. Start and heel one', `Rows 1 to ${p.rHeel1}. Video ${v('4:33','4:33')} and ${v('10:24','10:24')}`, 'sole', 'heel')}
+  ${table([row('Chain', N, 'Waste yarn. It looks too long; that is normal.'), row(`Rows 1 to ${a}`, N, 'Main yarn. Full rows.', a), row(`Row ${a + 1}`, N - 2, `Leave 2 at the toe. ${v('9:15','Put the marker')} on stitch <b>${F}</b>, counted from the toe end.`), row(`Row ${p.rHeel1}`, F - 2, 'To the marked stitch, then <b>2 more</b>. Now the heel starts.')])}
+  ${fig(m => heel1(p, false, m), 640, 'margin-top:16px;')}
+  <h3>How to make each step, from the bottom up</h3>
+  <ol class="steps"><li><b>To the toe:</b> ${v('10:40','turn, <b>no chain</b>. Skip 2 stitches')}, start in the 3rd. Make the number in the drawing.</li><li><b>Back:</b> ${v('12:03','chain 1, turn')}. Make the same number.</li><li><b>Fix it to the leg:</b> <i class="j"></i>${v('12:52','1 join, then 1 normal stitch')}. Go to the next step up.</li></ol>
+  <p>On the top step, ${v('18:51','turn after the 2')} and ${v('19:07','go up to the opening')}: 2 on the heel, a join at 3, then the rest.</p>`);
+
+  const t2 = [row(rr(p.rHeel1 + 1, p.rHeel1 + 2), L - 4, `Row ${p.rHeel1 + 1}: ${C + 2} stitches, then ${v('21:14','down the steps')} as in the drawing. Leave 2 at the toe. Row ${p.rHeel1 + 2}: back.`, 2)];
+  for (let i = 3; i <= T; i++) t2.push(row(rr(a + 2 * i - 1, a + 2 * i), L - 2 * i, `Leave 2 more at the toe. Then back.`, 2));
+  t2.push(row(rr(p.rClose1, p.rClose1 + 1), L, `Row ${p.rClose1}: ${v('26:08','over all the steps')} to the toe end, ${list(L - 2 * T + 1, T)} Row ${p.rClose1 + 1}: back.`, 2));
+  for (let i = T; i >= 1; i--) { const x = p.rClose1 + 2 + 2 * (T - i); t2.push(row(rr(x, x + 1), L - 2 * i, i === T ? `Leave <b>${2 * T}</b> at the toe. Then back.` : `Row ${x}: ${i === T - 1 ? v('29:21', '2 longer') : '2 longer'}, ${J(L - 2 * i - 1)} Row ${x + 1}: back.`, 2)); }
+  page(`${head('Step 3. Close the heel, shape the toe', `Rows ${p.rHeel1 + 1} to ${p.rTop - 1}. Video ${v('20:26','20:26')} and ${v('27:28','27:28')}`, 'toe', 'heel')}
+  ${fig(m => heel1(p, true, m), 600)}
+  ${table(t2)}
+  <p style="margin-top:16px">The toe makes steps too. The drawing on page 6 shows them.</p>`);
+
+  const full = [row(`Row ${p.rTop}`, L, `${J(L - 1)} ${v('32:58','You are at the toe end')} again.`), row(rr(p.rTop + 1, p.rDown - 1), L, 'Full rows.', M - 1)], t4 = [];
+  for (let i = 1; i <= T; i++) { const x = p.rDown + 2 * (i - 1); t4.push(row(rr(x, x + 1), L - 2 * i, i === 1 ? 'Leave 2 at the toe. Then back.' : 'Leave 2 more. Then back.', 2)); }
+  t4.push(row(rr(p.rClose2, p.rClose2 + 1), L, `Row ${p.rClose2}: ${v('37:51','over all the steps')}, ${list(L - 2 * T + 1, T)} Row ${p.rClose2 + 1}: back.`, 2));
+  for (let i = T; i >= 2; i--) { const x = p.rUp2 + 2 * (T - i); t4.push(row(rr(x, x + 1), L - 2 * i, i === T ? `Leave <b>${2 * T}</b> at the toe. Then back.` : `Row ${x}: ${i === T - 1 ? v('40:21', '2 longer') : '2 longer'}, ${J(L - 2 * i - 1)} Row ${x + 1}: back.`, 2)); }
+  page(`${head('Steps 4 and 5. Foot, second toe side', `Rows ${p.rTop} to ${p.rHeel2 - 1}. Video ${v('32:04','32:04')} and ${v('34:15','34:15')}`, 'top', 'toe')}
+  <h3 style="margin-top:0">Step 4. Top of the foot</h3>${table(full)}
+  <h3>Step 5. Toe, second side</h3>${table(t4)}
+  <h3>How the toe steps look</h3>${fig(m => toeFig(p, m), T > 5 ? 500 : 620)}`);
+
+  page(`${head('Step 6. Heel two', `All of this is row ${p.rHeel2}. Video ${v('41:41','41:41')}`, 'heel')}
+  <p>This heel grows from 2 to ${H}. ${v('41:49','Put the marker')} on stitch <b>${C}</b>, counted from the opening. Here you <b>chain 1 at every turn</b>.</p>
+  ${fig(m => heel2(p, false, m))}
+  <h3>How to make each step, from the top down</h3>
+  <ol class="steps"><li><b>To the toe:</b> ${v('44:05','chain 1, turn')}. Make the number in the drawing. It is 2 more than before: 1 join, then 1 normal stitch at the end. The red number tells you which stitch is the join.</li><li><b>Back:</b> chain 1, turn. Make the same number. Nothing to join here.</li><li><b>Last time:</b> after ${H} back, ${v('50:44','chain 1, turn and go')} ${F - 2} toward the toe, ${J(H + 1)}and ${J(F - 3)}</li></ol>`);
+
+  page(`${head('Step 7. Last rows', `Rows ${p.rHeel2 + 1} to ${R - 1}. Video ${v('53:05','53:05')}`, 'sole')}
+  <p>Row ${p.rHeel2 + 1} goes around the outside of the heel, in 3 parts: A, B, C. Chain 1, turn.</p>
+  ${fig(m => heel2(p, true, m))}
+  <p><b>A and C</b> are normal stitches. C begins at your marker.</p>
+  <p><b>B is the heel edge.</b> It has ${H / 2} small bumps, with a space after each one. ${v('54:43','Make 1 stitch in each bump')}: hook under the bump and its thread together. Then make <b>1 in the space</b>. That is ${H} stitches.</p>
+  ${fig(m => edgeFig(p, m), 560)}
+  ${table([row(`Row ${p.rHeel2 + 1}`, N - 2, `A ${F - 2} + B ${H} + C ${C}`), row(`Row ${p.rHeel2 + 2}`, N, `${J(N - 1)} ${v('57:23','All the way to the toe end')}.`), ...(R - 1 > p.rHeel2 + 2 ? [row(rr(p.rHeel2 + 3, R - 1), N, R - 1 - p.rHeel2 - 2 > 1 ? 'Full rows.' : 'Full row.', R - 1 - p.rHeel2 - 2)] : [])])}
+  <div class="note"><p><b>Count row ${p.rHeel2 + 2}.</b> It must have ${N} stitches, the same as your first chain. If not, find the mistake now. The seam will not match later.</p></div>`);
+
+  page(`${head('Step 8. Sew the seam and the toe', `Video ${v('58:05','58:05')} and ${v('1:05:19','1:05:19')}. Watch the seam once before you begin`, 'seam', 'close')}
+  <h3 style="margin-top:0">Long seam, from the opening to the toe</h3>
+  <ol class="steps"><li>${v('58:12','Crochet one more row')} only to measure the yarn. Add 30 cm, cut, and pull that row out. Thread the needle.</li><li>${v('59:05','Put the needle into the last stitch')}. This copies the chain 1.</li><li>${v('1:00:24','Repeat A to D')} down to the toe. Pull each one as snug as your crochet.</li></ol>
+  ${fig(seamFig)}
+  <table><tr><td class="num">A</td><td>${v('59:28','Pick up the <b>2 strands</b>')} that the waste yarn goes through.</td></tr><tr><td class="num">B</td><td>Go into the <b>loop you just made</b>.</td></tr><tr><td class="num">C</td><td>Come out through the <b>edge stitch</b> of the last row.</td></tr><tr><td class="num">D</td><td>Go into the <b>next edge stitch</b> and back through the <b>loop you just made</b>.</td></tr></table>
+  <h3>Toe</h3>
+  <ol class="steps"><li>${v('1:05:19','Tie the two tails')} in a small knot. ${v('1:05:27','Pull out the waste yarn')}.</li><li>Turn to the wrong side. ${v('1:06:03','Whip stitch across the toe')}, from each ridge to the ridge opposite. Catch the ridge at each end too.</li><li>${v('1:06:52','Sew back')}, pull tight, end in the center. ${v('1:07:50','Hide the tails')} along a row.</li><li>Turn right side out. Wash, dry, iron lightly. Make the second sock the same way.</li></ol>`);
+  document.getElementById('out').innerHTML = P.html;
+}
+const $ = i => document.getElementById(i), kids = document.createElement('optgroup'), big = document.createElement('optgroup');
+kids.label = 'Kids, by age'; big.label = 'Women and men, EU size';
+SIZES.forEach((z, i) => (z.kid ? kids : big).append(new Option(z.kid ? `${z.name}, ${z.eu}, foot ${z.cm} cm` : z.name, i)));
+$('size').append(kids, big);
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }, save = (k, d) => { try { localStorage.setItem(k, JSON.stringify(d)); } catch (e) {} };
+// Settings in the link win. Without them, use the ones from last time.
+const q = new URLSearchParams(location.hash.length > 1 ? location.hash.slice(1) : load('sock-set', ''));
+const yarn = () => YARNS[$('y').value], base = () => yarn().g;
+$('size').value = q.get('size') || 3; if (YARNS[q.get('y')]) $('y').value = q.get('y');
+$('g').value = q.get('g') || base()[0]; $('r').value = q.get('r') || base()[1]; if (q.get('x')) $('x').value = q.get('x');
+const clamp = (e, d) => Math.min(+e.max, Math.max(+e.min, Math.round(+e.value) || d));
+const FIELDS = ['size', 'y', 'g', 'r', 'x'], now = () => new URLSearchParams(FIELDS.map(i => [i, $(i).value])).toString();
+// Ticks are saved for each size and setting: page + row name + number of the box.
+const boxes = () => { const o = {}; document.querySelectorAll('#out .page').forEach((g, n) => g.querySelectorAll('tr').forEach(t => { const name = t.querySelector('td.rw,td.r'); t.querySelectorAll('input').forEach((e, i) => { o[`${n + 1}|${name.textContent}|${i}`] = e; }); })); document.querySelectorAll('#out .bx').forEach(e => { (o['bx|' + e.dataset.b] ||= []).push(e); }); return o; };
+const isOn = e => Array.isArray(e) ? e[0].getAttribute('aria-checked') === 'true' : e.checked, setOn = (e, on) => Array.isArray(e) ? e.forEach(b => b.setAttribute('aria-checked', on)) : e.checked = on;
+const showClear = () => { $('clear').hidden = !Object.values(boxes()).some(isOn); };
+const saveTicks = () => { const all = load('sock-ticks', {}), on = Object.entries(boxes()).filter(([, e]) => isOn(e)).map(([k]) => k); if (on.length) all[now()] = on; else delete all[now()]; save('sock-ticks', all); showClear(); };
+const loadTicks = () => { const o = boxes(); (load('sock-ticks', {})[now()] || []).forEach(k => o[k] && setOn(o[k], true)); showClear(); };
+const draw = () => { drawPage(); save('sock-set', now()); loadTicks(); };
+const drawPage = () => render(plan({ ...pick(SIZES[+$('size').value], yarn().cotton), yarn: yarn().name }, clamp($('g'), base()[0]), clamp($('r'), base()[1]), +$('x').value));
+FIELDS.forEach(i => $(i).addEventListener('change', () => { if (i === 'y') [$('g').value, $('r').value] = base(); if (i === 'g' || i === 'r') $(i).value = clamp($(i), base()[i === 'g' ? 0 : 1]); draw(); }));
+const tick = e => { const k = e.target.dataset && e.target.dataset.b; if (!k || !(e.type === 'click' || e.key === ' ' || e.key === 'Enter')) return; e.preventDefault(); const all = document.querySelectorAll(`.bx[data-b="${k}"]`), on = all[0].getAttribute('aria-checked') !== 'true'; all.forEach(b => b.setAttribute('aria-checked', on)); saveTicks(); };
+$('out').addEventListener('change', saveTicks); $('clear').addEventListener('click', () => { if (confirm('Clear all ticks for this size?')) { Object.values(boxes()).forEach(e => setOn(e, false)); saveTicks(); } });
+$('out').addEventListener('click', tick); $('out').addEventListener('keydown', tick);
+const root = document.documentElement, themeBtn = $('theme');
+const setTheme = t => { root.dataset.theme = t; themeBtn.textContent = t === 'dark' ? 'Light mode' : 'Dark mode'; };
+themeBtn.addEventListener('click', () => { const t = root.dataset.theme === 'dark' ? 'light' : 'dark'; setTheme(t); try { localStorage.setItem('sock-theme', t); } catch (e) {} });
+setTheme(root.dataset.theme);
+draw();
+</script>
+</body>
+</html>
