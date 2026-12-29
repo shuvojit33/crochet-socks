@@ -78,7 +78,8 @@ a.v { color:inherit; text-decoration:underline; text-decoration-color:var(--heel
 @media print { td.tk input:checked,.st input:checked { background:#fff; border-color:var(--ink); } .bx[aria-checked=true] { fill:#fff; stroke:var(--ink); } }
 /* The page with the stretch note needs a little more room on paper. */
 @media print { .page:has(.stretch) { padding-top:10mm; padding-bottom:8mm; } .page:has(.stretch) li { margin-bottom:3px; } .page:has(.stretch) h3 { margin-top:16px; }
-  .page:has(.steps + .full) { padding-top:9mm; padding-bottom:8mm; } .page:has(.steps + .full) h3 { margin-top:12px; } .page:has(.steps + .full) .steps li { margin-bottom:6px; }
+  .page:has(.steps + .full) { padding-top:9mm; padding-bottom:8mm; } .page:has(.steps + .full) h3 { margin-top:12px; } .page:has(.steps + .full) .steps li { margin-bottom:3px; } .page:has(.steps + .full) footer { padding-top:4px; }
+  .page:has(.note + h3):not(:has(.stretch)) { padding-top:12mm; padding-bottom:10mm; }
   .page:has(.short) { padding-top:8mm; padding-bottom:7mm; } .short .sub { max-width:none; font-size:14px; margin-bottom:6px; } }
 /* Bigger check boxes on screen only. The print keeps the small ones. */
 @media screen {
@@ -276,10 +277,10 @@ function heel1(p, close, m) {
   const mk = `<circle cx="${x1 - 6}" cy="${y0 + 8}" r="8" fill="${col.mark}" stroke="${col.cut}" stroke-width="2"/>`;
   if (!close && m) {
     const c = y0 + sh + 24;
-    o += arrow(`M${x0 + 10} ${y0 + 9}H${x1 - 24}`) + mk + T_(x0, c, `Row ${p.rHeel1} starts at the toe:`, { w:600, s:14 }) + T_(x0, c + 19, `${p.F - 2} stitches to the marker, then 2 more`, { w:600, s:14 });
+    o += arrow(`M${x0 + 10} ${y0 + 9}H${x1 - 24}`) + mk + T_(x0, c, `Row ${p.rHeel1} starts where row ${p.a + 1} stopped:`, { w:600, s:14 }) + T_(x0, c + 19, `${p.F - 2} stitches to the marker, then 2 more`, { w:600, s:14 });
     o += T_(x0, c + 43, `Green: marker, stitch ${p.N - p.F + 1} of row ${p.a + 1}`, { w:600, s:14, f:col.mark }) + T_(x0, c + 62, 'Each red dot is a join', { s:14 });
   } else if (!close) {
-    o += arrow(`M${x0 + 10} ${y0 + 9}H${x1 - 24}`) + T_(x0, y0 + sh + 25, `Row ${p.rHeel1} starts at the toe: ${p.F - 2} stitches to the marker, then 2 more`, { w:600 }) + mk;
+    o += arrow(`M${x0 + 10} ${y0 + 9}H${x1 - 24}`) + T_(x0, y0 + sh + 25, `Row ${p.rHeel1} starts where row ${p.a + 1} stopped: ${p.F - 2} stitches to the marker, then 2 more`, { w:600 }) + mk;
     o += `<path d="M${x1 + 1} ${y0 + 14}L${x1 + sh + 14} ${y0 + 14}" stroke="${col.mark}" stroke-width="2"/>` + T_(x1 + sh + 18, y0 + 11, 'Marker,', { w:600, f:col.mark }) + T_(x1 + sh + 18, y0 + 30, `stitch ${p.N - p.F + 1}`, { w:600, f:col.mark }) + T_(x1 + sh + 18, y0 + 48, `of row ${p.a + 1}`, { s:14, f:col.mark });
     o += T_(x1 + sh + 18, y0 - wy + 6, 'Each red dot', { s:14 }) + T_(x1 + sh + 18, y0 - wy + 24, 'is a join', { s:14 });
   } else {
@@ -426,10 +427,10 @@ function render(p) {
   for (let i = T; i >= 2; i--) { const x = p.rUp2 + 2 * (T - i); s5.push(ln(x, x + 1, L - 2 * i, i === T ? `${v('39:05', `Leave ${2 * T} at the toe`)}.` : `${i === T - 1 ? v('40:21', '2 longer') : '2 longer'} ${J(L - 2 * i - 1)}`)); }
   page(`<div class="short${T > 4 ? ' t3' : ' t2'}"><h2>Short version: everything you need on one page</h2>
   <p class="sub">${sizeName}, ${z.yarn.toLowerCase()}, ${p.g} stitches and ${p.r} rows in 10 cm. Use this page when you know the steps. If not, follow pages 3 to 9. Underlined words open the video.</p>
-  <ul><li>Slip stitch in the back loop only. Chain 1 and turn after every row.</li><li>Even rows start at the opening. Odd rows start at the toe. In a pair, the second row is the way back.</li><li>${J(C + 3)} = stitch ${C + 3} is a join. The stitch after it is normal.</li></ul>
+  <ul><li>Slip stitch in the back loop only. Chain 1 and turn after every row.</li><li>Even rows start at the opening. Odd rows start at the toe side, where the row before stopped.</li><li>${J(C + 3)} = stitch ${C + 3} is a join. The stitch after it is normal. In a pair, the second row is the way back.</li></ul>
   <div class="st hd"><div>Step</div><table><tr><td class="r">Row</td><td class="n">Stitches</td><td><div class="f"><div></div><div>Done</div></div></td></tr></table></div>
   ${st(col.soft, '1. Start', 4, ln(0, 0, N, `${v('4:35','Chain, with waste yarn')}.`), ln(1, a, N, `${v('5:41','Full rows, main yarn')}.`), ln(a + 1, a + 1, N - 2, `From the opening: <b>${mk}</b>, ${v('9:15',`marker on the ${nth(mk)}`)}, then <b>${F - 3}</b> more. ${v('8:44','Leave 2 at the toe')}.`))}
-  ${st(col.heel, '2. Heel one', 4, ln(p.rHeel1, p.rHeel1, F, `From the toe: <b>${F - 2}</b> to the marker, then ${v('10:31','2 more')}. ${v('10:40','Turn, no chain, skip 2')}.<br><b>${evens(4, H).reverse().join(', ')}</b>: each one to the toe and ${v('12:03','back')}, then <i class="j"></i>${v('12:52','join + 1')}, turn, no chain, skip 2.<br><b>2</b> ${v('18:51','to the toe')}, <b>2</b> back, then <b>${C}</b> leg stitches ${v('19:07','to the opening')} ${J(3)}`))}
+  ${st(col.heel, '2. Heel one', 4, ln(p.rHeel1, p.rHeel1, F, `Turn where row ${a + 1} stopped; the 2 at the toe stay empty. <b>${F - 2}</b> back to the marker, then ${v('10:31','2 more')}. ${v('10:40','Turn, no chain, skip 2')}.<br><b>${evens(4, H).reverse().join(', ')}</b>: each one to the toe and ${v('12:03','back')}, then <i class="j"></i>${v('12:52','join + 1')}, turn, no chain, skip 2.<br><b>2</b> ${v('18:51','to the toe')}, <b>2</b> back, then <b>${C}</b> leg stitches ${v('19:07','to the opening')} ${J(3)}`))}
   ${st(col.toe, '3. Toe, first side', 5, ...s3)}
   ${st(col.soft, '4. Top of the foot', 6, ln(p.rTop, p.rTop, L, `${v('32:58','To the toe end')} ${J(L - 1)}`), ln(p.rTop + 1, p.rDown - 1, L, 'Full rows.'))}
   ${st(col.toe, '5. Toe, second side', 6, ...s5)}
@@ -445,14 +446,14 @@ function render(p) {
   <p>Cotton stretches less than wool. If the sock is hard to pull over the heel, choose Wider. Try the piece on the foot after heel one.</p>${z.yarn === YARNS.m.name ? '<p class="stretch"><b>This yarn stretches about one third.</b> A 67 chain, 45 row sock pulled by hand: from 25 to 33 cm long, from 6.9 to 9.2 cm wide (flat). On a foot it stretches less.</p>' : ''}</div>
   ${Math.abs(p.off) > .07 ? `<div class="note" style="border-color:var(--yarn)"><p><b>Your yarn does not fit this size well.</b> The sock will be about ${Math.round(Math.abs(p.off) * 100)}% ${p.off > 0 ? 'wider' : 'narrower'} than it should. Use thinner yarn, a smaller hook or another size.</p></div>` : ''}
   <h3>Every row</h3>
-  <ul><li>Chain 1, turn, first slip stitch in the 2nd chain from the hook. The chain 1 does not count.</li><li>Slip stitch in the <b>back loop only</b>, always.</li><li>Even rows start at the opening. Odd rows start at the toe. The starting tail hangs at the toe.</li></ul>
+  <ul><li>Chain 1, turn, first slip stitch in the 2nd chain from the hook. The chain 1 does not count.</li><li>Slip stitch in the <b>back loop only</b>, always.</li><li>Even rows start at the opening. Odd rows start at the toe side, where the row before stopped. The starting tail hangs at the toe.</li></ul>
   <h3>The join <i class="j" style="margin-left:4px"></i></h3>
   <p>Where a shorter row ended there is a step. ${v('12:52','The join')} closes the hole. One step is always 2 stitches: the join, then a normal stitch.</p>
   ${fig(joinFig, Math.abs(p.off) > .07 ? 470 : 690)}
   <p>${J(C + 3)} in this pattern means: stitch ${C + 3} of the row is a join.</p>`);
 
   page(`${head('Steps 1 and 2. Start and heel one', `Rows 1 to ${p.rHeel1}. Video ${v('4:33','4:33')} and ${v('10:24','10:24')}`, 'sole', 'heel')}
-  ${table([row('Chain', N, 'Waste yarn. It looks too long; that is normal. 1 too many? See page 7.'), row(`Rows 1 to ${a}`, N, 'Main yarn. Full rows.', a), row(`Row ${a + 1}`, N - 2, `Start at the opening. Make <b>${mk}</b> and ${v('9:15','put the marker')} on the ${nth(mk)}. Make <b>${F - 3}</b> more. Leave the last 2 at the toe.`), row(`Row ${p.rHeel1}`, F, `Start at the toe. Make <b>${F - 2}</b>; the last one goes in the marked stitch. Make <b>2 more</b>. Now the heel starts.`)])}
+  ${table([row('Chain', N, 'Waste yarn. It looks too long; that is normal. 1 too many? See page 7.'), row(`Rows 1 to ${a}`, N, 'Main yarn. Full rows.', a), row(`Row ${a + 1}`, N - 2, `Start at the opening. Make <b>${mk}</b> and ${v('9:15','put the marker')} on the ${nth(mk)}. Make <b>${F - 3}</b> more. Leave the last 2 at the toe.`), row(`Row ${p.rHeel1}`, F, `Turn where row ${a + 1} stopped. The 2 empty stitches at the toe stay empty. Make <b>${F - 2}</b> back toward the opening; the ${nth(F - 2)} goes in the marked stitch. Then <b>2 more</b>. Now the heel starts.`)])}
   ${fig(m => heel1(p, false, m), 600, 'margin-top:12px;')}
   <h3>How to make each step, from the bottom up</h3>
   <ol class="steps"><li><b>To the toe:</b> ${v('10:40','turn, <b>no chain</b>. Skip 2 stitches')}, start in the 3rd. Make the number in the drawing.</li><li><b>Back:</b> ${v('12:03','chain 1, turn')}. Make the same number.</li><li><b>Fix it to the leg:</b> <i class="j"></i>${v('12:52','1 join, then 1 normal stitch')}. Go to the next step up.</li></ol>
